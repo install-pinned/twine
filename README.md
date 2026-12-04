@@ -20,7 +20,7 @@ In your GitHub Actions workflow, use this action like so:
 
 ```yaml
       - name: Install twine from PyPI
-        uses: install-pinned/twine@7714812e37d09ff784c16e3867f05dfa3d47354d  # 7.0.0
+        uses: install-pinned/twine@7586a2f7a423cb3ffc6a40a6f47ca191d559f9e2  # 7.0.0
 ```
 
 You can [set up Dependabot](https://docs.github.com/en/code-security/dependabot/working-with-dependabot/keeping-your-actions-up-to-date-with-dependabot#example-dependabotyml-file-for-github-actions)
